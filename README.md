@@ -6,7 +6,7 @@
 
 One line: the sentence my mom has repeated ten thousand times, word for word the way she says it at the dinner table.
 
-Entry (66 chars): "Makan dulu, jangan main HP terus — nasinya sudah dingin dari tadi!"
+Entry (89 chars): "Jangan keluar rumah rambut masih basah, nanti masuk angin — sudah ibu bilang seribu kali!"
 
 `main.py` validates the line (1–200 characters, single line) and writes it to `/output/entry.txt`.
 
